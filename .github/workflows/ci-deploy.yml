@@ -2,7 +2,7 @@ name: CI / CD - Deployment
 
 on:
   push:
-    branches: ['main']
+    branches: ['main', 'gym']
   workflow_dispatch:
 
 # Permissões necessárias para o GitHub Pages ler e publicar os arquivos
